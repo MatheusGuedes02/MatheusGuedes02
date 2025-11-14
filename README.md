@@ -3,4 +3,3 @@ Meu nome é Matheus Guedes Grigorio e estou no primeiro semestre de ciência da 
 
 	-19 anos
 	-Começando a fazer meu caminho na área
-	-Estudos em machine learning e I.A
